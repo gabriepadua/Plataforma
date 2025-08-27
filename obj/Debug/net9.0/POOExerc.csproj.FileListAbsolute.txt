@@ -1,0 +1,14 @@
+C:\Users\Gabriel\Desktop\DEV\POOExerc\POOExerc\bin\Debug\net9.0\POOExerc.exe
+C:\Users\Gabriel\Desktop\DEV\POOExerc\POOExerc\bin\Debug\net9.0\POOExerc.deps.json
+C:\Users\Gabriel\Desktop\DEV\POOExerc\POOExerc\bin\Debug\net9.0\POOExerc.runtimeconfig.json
+C:\Users\Gabriel\Desktop\DEV\POOExerc\POOExerc\bin\Debug\net9.0\POOExerc.dll
+C:\Users\Gabriel\Desktop\DEV\POOExerc\POOExerc\bin\Debug\net9.0\POOExerc.pdb
+C:\Users\Gabriel\Desktop\DEV\POOExerc\POOExerc\obj\Debug\net9.0\POOExerc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gabriel\Desktop\DEV\POOExerc\POOExerc\obj\Debug\net9.0\POOExerc.AssemblyInfoInputs.cache
+C:\Users\Gabriel\Desktop\DEV\POOExerc\POOExerc\obj\Debug\net9.0\POOExerc.AssemblyInfo.cs
+C:\Users\Gabriel\Desktop\DEV\POOExerc\POOExerc\obj\Debug\net9.0\POOExerc.csproj.CoreCompileInputs.cache
+C:\Users\Gabriel\Desktop\DEV\POOExerc\POOExerc\obj\Debug\net9.0\POOExerc.dll
+C:\Users\Gabriel\Desktop\DEV\POOExerc\POOExerc\obj\Debug\net9.0\refint\POOExerc.dll
+C:\Users\Gabriel\Desktop\DEV\POOExerc\POOExerc\obj\Debug\net9.0\POOExerc.pdb
+C:\Users\Gabriel\Desktop\DEV\POOExerc\POOExerc\obj\Debug\net9.0\POOExerc.genruntimeconfig.cache
+C:\Users\Gabriel\Desktop\DEV\POOExerc\POOExerc\obj\Debug\net9.0\ref\POOExerc.dll
